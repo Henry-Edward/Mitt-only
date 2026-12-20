@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Ringe</string>
+    <string name="tagline_normal">Designed to be Mitt</string>
+    <string name="tagline_hebrew">נועד להיות מיט</string>
+    <string name="cd_like_item">Like this prompt or photo</string>
+    <string name="cd_pass_profile">Pass on this Mitt Romney</string>
+    <string name="cd_send_rose">Send a Rose</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_sound_toggle">Toggle retro Android sounds</string>
+</resources>

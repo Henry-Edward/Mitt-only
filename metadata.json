@@ -1,0 +1,6 @@
+{
+  "name": "Ringe",
+  "description": "A Hinge-inspired dating parody where every profile is Mitt Romney, likes trigger instant auto-matches and multiplying Mitt message storms, with Hebrew/Normal language selection, retro Android sound effects, and Android 5.1 support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
